@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #222;
+}
+input, button {
+  font: inherit;
+  padding: 0.4rem 0.6rem;
+}
+button { cursor: pointer; }
+a { color: #1a56db; }

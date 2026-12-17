@@ -1,0 +1,16 @@
+# Teacher's lab handouts (not part of the submission)
+assigment/
+
+# Backup of the original starter repo's .git
+.backup-git/
+
+# Secrets / local files (also ignored inside each project)
+.env
+*.p12
+*.pem
+log/
+node_modules/
+target/
+dist/
+.vscode/
+.idea/
